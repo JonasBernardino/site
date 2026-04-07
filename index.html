@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Premium | Simplificando o Desenvolvimento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="blob-glow"></div>
+
+    <header>
+        <nav class="container">
+            <div class="logo">DOCKER<span>LAB</span></div>
+            <div class="nav-links">
+                <a href="#conceitos">Conceitos</a>
+                <a href="#solucao">Solução</a>
+                <a href="#vantagens">Vantagens</a>
+            </div>
+            <a href="#" class="btn-sm">Documentação</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <span class="badge">Introdução ao Docker</span>
+                <h1>Entenda o Docker de forma <span>simples</span> e moderna</h1>
+                <p>O Docker permite que você empacote sua aplicação com todas as dependências necessárias, garantindo que ela funcione em qualquer lugar. Do desenvolvimento ao deploy, sem surpresas.</p>
+                <div class="hero-btns">
+                    <a href="#conceitos" class="btn-primary">Começar Agora</a>
+                    <a href="#" class="btn-secondary">Ver Vídeo</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">bash — docker-deploy</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="line"><span class="cmd">$</span> docker build -t meu-nginx .</p>
+                        <p class="line-status">... enviando contexto de build</p>
+                        <p class="line-status success">✓ Imagem criada com sucesso</p>
+                        <p class="line"><span class="cmd">$</span> docker run -d -p 8080:80 meu-nginx</p>
+                        <p class="line-status">... iniciando container</p>
+                        <p class="line-status success">✓ Container em execução (ID: 7f3a2b)</p>
+                        <p class="line-status info">→ Aplicação disponível em: localhost:8080</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="conceitos" class="concepts container">
+            <div class="section-header">
+                <h2>Conceitos Fundamentais</h2>
+                <p>Os três pilares que sustentam o ecossistema Docker.</p>
+            </div>
+            <div class="grid-cards">
+                <div class="card">
+                    <div class="card-icon">📦</div>
+                    <h3>Imagem</h3>
+                    <p>Um pacote somente leitura que contém o código, bibliotecas e configurações da sua aplicação. É o seu "template" de execução.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3>Container</h3>
+                    <p>A instância viva de uma imagem. É um ambiente isolado onde sua aplicação realmente roda, consumindo recursos de forma eficiente.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💾</div>
+                    <h3>Volume</h3>
+                    <p>O mecanismo para persistir dados gerados pelos containers. Garante que suas informações não sumam quando o container parar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="solucao" class="comparison container">
+            <div class="comparison-wrapper">
+                <div class="comp-box negative">
+                    <span class="comp-label">Sem Docker</span>
+                    <h3>"Na minha máquina funciona"</h3>
+                    <ul>
+                        <li>Ambientes inconsistentes entre devs</li>
+                        <li>Instalações manuais demoradas</li>
+                        <li>Conflitos de versões de bibliotecas</li>
+                        <li>Falhas críticas no momento do deploy</li>
+                    </ul>
+                </div>
+                <div class="comp-box positive">
+                    <span class="comp-label">Com Docker</span>
+                    <h3>Padronização Total</h3>
+                    <ul>
+                        <li>Ambiente idêntico em qualquer PC</li>
+                        <li>Portabilidade absoluta entre nuvens</li>
+                        <li>Execução previsível e segura</li>
+                        <li>Isolamento total de processos</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="vantagens" class="benefits container">
+            <div class="section-header">
+                <h2>Por que usar Docker?</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h4>Agilidade</h4>
+                    <p>Suba novos ambientes em segundos, não horas.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Escalabilidade</h4>
+                    <p>Replique containers facilmente para aguentar tráfego.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Economia</h4>
+                    <p>Use menos recursos que Máquinas Virtuais tradicionais.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Segurança</h4>
+                    <p>Aplicações isoladas reduzem riscos de invasão lateral.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta container">
+            <div class="summary-box">
+                <h2>Resumo para nunca esquecer</h2>
+                <div class="summary-grid">
+                    <div class="summary-item">
+                        <span class="label">Dockerfile</span>
+                        <span class="arrow">→</span>
+                        <span class="desc">A Receita</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Imagem</span>
+                        <span class="arrow">→</span>
+                        <span class="desc">O Bolo Pronto</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Container</span>
+                        <span class="arrow">→</span>
+                        <span class="desc">Alguém comendo o bolo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DockerLab - Educação Tecnológica de Alto Nível</p>
+    </footer>
+
+</body>
+</html>
